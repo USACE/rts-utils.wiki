@@ -14,4 +14,7 @@ _Please note, script_downloader has been replaced by the new process below._
 1. 
 
 ## Script Documentation
-[Cumulus](cumulus)
+* [Cumulus](cumulus)
+* [Watershed Extract](watershed-extract)
+* [Get USGS](get-usgs)
+* [CWMS RADAR](cwms-radar)
