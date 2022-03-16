@@ -1,5 +1,3 @@
-rts-utils wiki
-
 ## Getting started
 
 _Please note, script_downloader has been replaced by the new process below._
