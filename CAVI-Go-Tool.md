@@ -12,6 +12,8 @@ All subcommands provide the user a couple ways to provide inputs to the running 
 
 # CAVI Go Tool Usage
 
+## Flag Options
+
 ```
 usage: /path/to/go/tool/cavi
 
@@ -40,4 +42,18 @@ Options:
         Subcommands: extract, grid, and get
   -timeout float
         Grid download timeout (sec); default=300 (default 300)
+```
+
+## Standard Input (JSON String)
+
+GET request example
+
+```
+{
+    "Scheme": "https",
+    "host": "some-api.corps.cloud",
+    "Subcommand": "get",
+    "StdOut": "true",
+    "Endpoint": "some_endpoint"
+}
 ```
