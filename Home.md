@@ -22,7 +22,17 @@ After restarting the CAVI, you should now have the following scripts available:
 
 
 ### How to update:
-1. 
+- Initialization of the **rtsutils** package provides a script (**rtsutils_update.py**) to update changes in the `rts-utils` repo
+- Running **rtsutils_update.py** executes a `Go` implementation of `git pull` updating the local copy of any changes
+- The user is presented with a message dialog returning results but it is good practice to review the `Console Output`
+
+Successful execution with repository up-to-date
+```
+2022/03/16 11:16:29 Service up: https://github.com
+2022/03/16 11:16:29 Initiating 'git' command
+2022/03/16 11:16:30 Repository already up-to-date
+```
+
 
 ## Script Documentation
 * [Cumulus](cumulus)
