@@ -1,4 +1,4 @@
-CAVI Script: rtsutils_init.py
+# Get the Code
 
 ```
 """Initialize the user with rtsutils
