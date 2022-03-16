@@ -14,6 +14,10 @@ Upon successful setup completion, you should see the following:
 
 ![Screen Shot 2022-03-16 at 11 04 27 AM](https://user-images.githubusercontent.com/46494851/158621544-b00c16df-4da1-4c3f-9d6d-1d9dc3f58e83.png)
 
+After restarting the CAVI, you should now have the following scripts available:
+
+![Screen Shot 2022-03-16 at 11 07 41 AM](https://user-images.githubusercontent.com/46494851/158622288-47de3a62-b11c-4920-bfbb-878f3c0092d1.png)
+
 
 
 
