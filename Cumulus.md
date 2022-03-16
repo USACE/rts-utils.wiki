@@ -10,5 +10,5 @@ params_ = {
 }
 ```
 
-`Timeout` can be increased to facilitate long download times.  `Host` should be set properly already.  The `Scheme` should not be modified.
+`Timeout` can be increased to facilitate long download times or completely left out of the configuration to default to 300 seconds.  `Host` should already be set properly.  The `Scheme` should not be modified.
 
