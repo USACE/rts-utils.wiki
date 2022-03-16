@@ -9,3 +9,35 @@ The CAVI Go tool provides subcommands for `get`, `git`, `grid`, and `extract`.  
 # Sub Command Inputs
 
 All subcommands provide the user a couple ways to provide inputs to the running program, either switches or standard input.  Standard input is a JSON string.
+
+# CAVI Go Tool Usage
+
+```
+usage: /path/to/go/tool/cavi
+
+Options:
+  -after string
+        After time (StartTime UTC); default=now-7 days (default "2022-03-09T19:12:01Z")
+  -auth string
+        Authorization Token
+  -before string
+        Before time (EndTime UTC); default=now (default "2022-03-16T19:12:01Z")
+  -branch string
+        GitHub repository branch name
+  -endpoint string
+        Get response body from endpoint
+  -host string
+        URL host; default=localhost (default "localhost")
+  -id string
+        UUID
+  -path string
+        Path to target repository
+  -product value
+        Product List; --product value --product value --product value...
+  -scheme string
+        URL scheme; default=https (default "https")
+  -sub string
+        Subcommands: extract, grid, and get
+  -timeout float
+        Grid download timeout (sec); default=300 (default 300)
+```
