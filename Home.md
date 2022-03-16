@@ -39,5 +39,5 @@ Successful execution with repository up-to-date
 ## Script Documentation
 * [Cumulus](CAVI-Scripts#cumulus-grid-download)
 * [Watershed Extract](CAVI-Scripts#extract-timeseries)
-* [Get USGS](get-usgs)
-* [CWMS RADAR](cwms-radar)
+* [Get USGS](CAVI-Scripts#get-usgs)
+* [CWMS RADAR](CAVI-Scripts#cwms-radar-2-dss)
