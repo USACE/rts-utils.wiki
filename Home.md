@@ -4,6 +4,8 @@ rts-utils wiki
 
 _Please note, script_downloader has been replaced by the new process below._
 
+`rtsutils` has been refactored to act more like an installed Python package within the CAVI virtual environment.  Code that once added `rtsutils` to the `PYTHONPATH`, within each script, has been removed and CAVI configurations modified by the installer placing the package in the `PYTHONPATH`.  This allows for traditional `import` statements accessing `rtsutils` modules.  A single `include` statement will be added to the CWMS installation CAVI configuration file during the installation process.
+
 ### How to install:
 1. Copy the contents of [rtsutils_init.py](https://raw.githubusercontent.com/USACE/rts-utils/stable/dist/rtsutils_init.py)
 2. Create a new script in the CWMS CAVI/HEC-RTS called **rtsutils_init**
