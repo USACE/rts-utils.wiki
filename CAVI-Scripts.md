@@ -1,4 +1,4 @@
-# Get the Code
+# rtsutils_init.py
 
 ```
 """Initialize the user with rtsutils
