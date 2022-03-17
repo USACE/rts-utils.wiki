@@ -42,23 +42,31 @@ params_ = {
 
 ---
 
-## Example Scripts
+## Example Script
 
 ___TSID and DSS ID Lists___
 
 ```
+"""CWMS Radar Data to DSS
+"""
+
 import os
-import sys
+
+from rtsutils.cavi.jython import status
+from rtsutils.cwmsradar import CwmsRADAR
+
 from hec.heclib.util import HecTime
-# Add rtsutils package to sys.path before importing
-sys.path.append(os.path.join(os.environ['APPDATA'], "rsgis"))
-from rtsutils import cavistatus, cwmsradar
+from hec.script import MessageBox
+
 #
-tw = cavistatus.get_timewindow()
+tw = status.get_timewindow()
 if tw != None:
     st, et = tw
+    print("Time window: {}".format(tw))
 else:
-    raise Exception('No Forecast open to get a timewindow')
+    MessageBox.showError("No Forecast open or in 'Setup Tab'")
+    raise Exception("No Forecast open or in 'Setup Tab'")
+
 tsid_list = [
     'LRN/NAST1-CumberlandR-NashvilleTN.Stage.Inst.30Minutes.0.dcp-rev',
     'LRN/ANTT1-MillCr-AntiochTN.Precip-Inc.Total.30Minutes.30Minutes.dcp-rev',
@@ -81,18 +89,26 @@ cwmsdat.run()
 ___TSIDs and DSS IDs Defined by Configuration File___
 
 ```
+"""CWMS Radar Data to DSS
+"""
+
 import os
-import sys
+
+from rtsutils.cavi.jython import status
+from rtsutils.cwmsradar import CwmsRADAR
+
 from hec.heclib.util import HecTime
-# Add rtsutils package to sys.path before importing
-sys.path.append(os.path.join(os.environ['APPDATA'], "rsgis"))
-from rtsutils import cavistatus, cwmsradar
+from hec.script import MessageBox
+
 #
-tw = cavistatus.get_timewindow()
+tw = status.get_timewindow()
 if tw != None:
     st, et = tw
+    print("Time window: {}".format(tw))
 else:
-    raise Exception('No Forecast open to get a timewindow')
+    MessageBox.showError("No Forecast open or in 'Setup Tab'")
+    raise Exception("No Forecast open or in 'Setup Tab'")
+
 cwmsdat = cwmsradar.CwmsRADAR()
 cwmsdat.begintime = cwmsdat.format_datetime(HecTime(st))
 cwmsdat.endtime = cwmsdat.format_datetime(HecTime(et))
@@ -148,18 +164,25 @@ ___Example: Configuration file for TSIDs and DSS IDs___
 ___Locations Defined in Script___
 
 ```
+"""Get USGS Data to DSS
+"""
+
 import os
-import sys
-from hec.heclib.util import HecTime
+
+from rtsutils.cavi.jython import status
+from rtsutils.usgs import USGSDataRetrieve
+
 from hec.script import MessageBox
-# Add rtsutils package to sys.path before importing
-sys.path.append(os.path.join(os.environ['APPDATA'], "rsgis"))
-from rtsutils import cavistatus, usgs
-tw = cavistatus.get_timewindow()
+
+
+tw = status.get_timewindow()
 if tw != None:
     st, et = tw
+    print("Time window: {}".format(tw))
 else:
-    raise Exception('No Forecast open to get a timewindow')
+    MessageBox.showError("No Forecast open or in 'Setup Tab'")
+    raise Exception("No Forecast open or in 'Setup Tab'")
+
 rts_dss = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
 retrieve = usgs.USGSDataRetrieve()
 retrieve.set_dssfilename(rts_dss)
@@ -209,18 +232,25 @@ MessageBox.showInformation('Script Done!', 'Script Done')
 ___Locations Defined by File in Database Directory___
 
 ```
+"""Get USGS Data to DSS
+"""
+
 import os
-import sys
-from hec.heclib.util import HecTime
+
+from rtsutils.cavi.jython import status
+from rtsutils.usgs import USGSDataRetrieve
+
 from hec.script import MessageBox
-# Add rtsutils package to sys.path before importing
-sys.path.append(os.path.join(os.environ['APPDATA'], "rsgis"))
-from rtsutils import cavistatus, usgs
-tw = cavistatus.get_timewindow()
+
+
+tw = status.get_timewindow()
 if tw != None:
     st, et = tw
+    print("Time window: {}".format(tw))
 else:
-    raise Exception('No Forecast open to get a timewindow')
+    MessageBox.showError("No Forecast open or in 'Setup Tab'")
+    raise Exception("No Forecast open or in 'Setup Tab'")
+
 rts_dss = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
 retrieve = usgs.USGSDataRetrieve()
 retrieve.set_dssfilename(rts_dss)
