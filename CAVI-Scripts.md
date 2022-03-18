@@ -42,7 +42,7 @@ params_ = {
 
 ---
 
-## Example Script
+## Example Scripts
 
 ___TSID and DSS ID Lists___
 
