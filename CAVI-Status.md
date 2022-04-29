@@ -19,10 +19,3 @@
 
 ---
 
-## Example Scripts
-
-__Simple Usage__
-
-```jython
-
-```
