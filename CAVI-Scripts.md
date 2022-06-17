@@ -1,7 +1,29 @@
 # Cumulus Grid Download
 
-The initialization of the `rtsutils` package provides a template script (`cumulus.py`) that can be used as-is or copied.  Any changes to the template script will be overwritten if the initialization script (`rtsutil_init.py`) is executed.  `rtsutil_update.py` only updates any changes to the [rts-utils](https://github.com/USACE/rts-utils) repository; modified scripts in the CAVI watershed are safe and not overwritten.  Configurations for the Cumulus script are also safe because each script, and copy of that script, creates its own configuration dependency.  A `HEADLESS` option is provided in the code allowing the user to create the configuration (HEADLESS = False) and then executing without the GUI (HEADLESS = True).  There are parameters that the user may need to change but in most cases these should be good.
+The initialization of the `rtsutils` package provides a *template* script (`cumulus.py`) that can be used as-is or copied.  Any local modifications to template scripts **will be overwritten** when `rtsutil_init.py` or `rtsutil_update.py` are executed; configurations for *template* scripts are also overwritten.  **It is recommended to rename a script to keep any local modifications**.  A *configuration* file for each script is created, read, and written by the executing script.  Script and config are linked by name and only managed by the executing script.
 
+## Cumulus *Invoke* vs *Execute*
+Basic execution of the Cumulus script does not require any code modification.  The default behavior (*invoke*) is to present the user with a GUI to select a watershed, products, DSS file destination, save configurations, and execute the download request.  There is an option to *execute* the download request with pre-defined configutions without seeing the GUI, **HEADLESS** mode.  The **HEADLESS** option is controlled by one line in the code changing `HEADLESS = False` to `HEADLESS = True`.
+
+**Note:** A configuration, using the GUI, must be created before running **HEADLESS**
+
+### Code sample
+Invoke the GUI
+```python
+# headless run True takes predefined configurations and
+# False gives the user a UI to define the configurations
+HEADLESS = False
+```
+
+Execute Headless
+```python
+# headless run True takes predefined configurations and
+# False gives the user a UI to define the configurations
+HEADLESS = True
+```
+
+## Parameter Modifications
+These parameters can be modified but typically when troubleshooting with developer(s).  `Timeout` can be increased to facilitate long download times or completely left out of the configuration, default = 300 seconds.  `Host` should already be set properly.  The `Scheme` should not be modified.
 ```
 params_ = {
     "Host": "cumulus-api.corps.cloud",
@@ -10,8 +32,8 @@ params_ = {
 }
 ```
 
-`Timeout` can be increased to facilitate long download times or completely left out of the configuration to default to 300 seconds.  `Host` should already be set properly.  The `Scheme` should not be modified.  The time window is determined by the CAVI and active tab.  If the active tab is `Modeling` and no forecast open, an exception is raised and the program stops.
-
+## Time Window
+The time window is determined by the CAVI's active tab.  If the active tab is `Modeling` and no forecast open, an exception is raised and the program stops.
 
 # Watershed Extract
 
