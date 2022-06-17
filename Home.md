@@ -6,9 +6,10 @@ _Please note, script_downloader has been replaced by the new process below._
 
 ### How to install:
 1. Copy the contents of [rtsutils_init.py](https://raw.githubusercontent.com/USACE/rts-utils/stable/dist/rtsutils_init.py)
-2. Create a new script in the CWMS CAVI/HEC-RTS called **rtsutils_init**
-3. Paste the contents of Step 1 into the new script, saving the script.
-4. Run **rtsutils_init** (recommend running with console output to in case of errors)
+1. Create a new script in the CWMS CAVI/HEC-RTS called **rtsutils_init**
+1. Paste the contents of Step 1 into the new script, saving the script.
+1. Run **rtsutils_init** (recommend running with the CAVI's `Tools | Console Output...` in case of errors)
+1. Restart the CAVI to make sure the new package is read into the CAVI's VM
 
 Upon successful setup completion, you should see the following:
 
@@ -22,9 +23,12 @@ After restarting the CAVI, you should now have the following scripts available:
 
 
 ### How to update:
-- Initialization of the **rtsutils** package provides a script (**rtsutils_update.py**) to update changes in the `rts-utils` repo
-- Running **rtsutils_update.py** executes a `Go` implementation of `git pull` updating the local copy of any changes
+- Initialization of the **rtsutils** package provides a script (**rtsutils_update.py**) to update changes in the `rts-utils` local git repo
+- Running **rtsutils_update.py** executes a `Go` implementation of `git pull` reseting the local git repo and pulling from github
 - The user is presented with a message dialog returning results but it is good practice to review the `Console Output`
+- What is updated?
+    - The **rtsutils** package located in `%APPDATA%`
+    - All scripts in the active watershed; **local modifications will be overwritten**
 
 Successful execution with repository up-to-date
 ```
