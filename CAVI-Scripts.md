@@ -285,3 +285,13 @@ retrieve.set_locations_file(loc_file)
 retrieve.run()
 MessageBox.showInformation('Script Done!', 'Script Done')
 ```
+
+___Configuration file follows same format as original geUsgs script___
+
+```
+[USGS_LOC],SHEF_LOC,DSS_A-PART,DSS_B-PART,DSS_F-PART,PARAMETERS
+[03431800],ACST1,,ACST1-SycamoreCr-AshlandCityTN,dcp-rev,"Stage,Elevation,Flow,Precip"
+[03415000],ALPT1,,ALPT1-WFkObeyR-AlpineTN,dcp-rev,"Stage,Flow"
+[03610200],AMOK2,,AMOK2-ClarksR-AlmoKY,dcp-rev,"Stage,Flow"
+```
+
