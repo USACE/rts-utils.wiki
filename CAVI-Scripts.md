@@ -286,7 +286,7 @@ retrieve.run()
 MessageBox.showInformation('Script Done!', 'Script Done')
 ```
 
-___Configuration file follows same format as original geUsgs script___
+___Configuration file follows same format as original getUsgs script___
 
 ```
 [USGS_LOC],SHEF_LOC,DSS_A-PART,DSS_B-PART,DSS_F-PART,PARAMETERS
