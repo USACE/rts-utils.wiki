@@ -99,10 +99,10 @@ dssid_list = [
     '//ANNT1-MILLCR-ANTIOCHTN/PRECIP-INC//30MIN/DCP-REV/',
     '//ANDERSON/PRECIP-INC//15MIN/CCP-COMPUTED-REV'
 ]
-cwmsdat = cwmsradar.CwmsRADAR()
+cwmsdat = CwmsRADAR()
 cwmsdat.begintime = cwmsdat.format_datetime(HecTime(st))
 cwmsdat.endtime = cwmsdat.format_datetime(HecTime(et))
-cwmsdat.dssfile = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
+cwmsdat.dssfile = os.path.join(status.get_database_directory(), 'test-data.dss')
 cwmsdat.set_tsids(tsid_list)                   # Define TSID only tells the script to define DSS paths
 cwmsdat.set_tsids(tsid_list, dssid_list)       # Define TSID and DSS lists defines DSS path names
 cwmsdat.run()
@@ -131,11 +131,11 @@ else:
     MessageBox.showError("No Forecast open or in 'Setup Tab'")
     raise Exception("No Forecast open or in 'Setup Tab'")
 
-cwmsdat = cwmsradar.CwmsRADAR()
+cwmsdat = CwmsRADAR()
 cwmsdat.begintime = cwmsdat.format_datetime(HecTime(st))
 cwmsdat.endtime = cwmsdat.format_datetime(HecTime(et))
-cwmsdat.dssfile = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
-cwmsdat.read_config(os.path.join(cavistatus.get_database_directory(), 'cwms_radar.config'))
+cwmsdat.dssfile = os.path.join(status.get_database_directory(), 'test-data.dss')
+cwmsdat.read_config(os.path.join(status.get_database_directory(), 'cwms_radar.config'))
 cwmsdat.set_tsids()  # Reading the configutation file defines the lists but they still need to be set
 cwmsdat.run()
 ```
@@ -273,14 +273,14 @@ else:
     MessageBox.showError("No Forecast open or in 'Setup Tab'")
     raise Exception("No Forecast open or in 'Setup Tab'")
 
-rts_dss = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
-retrieve = usgs.USGSDataRetrieve()
+rts_dss = os.path.join(status.get_database_directory(), 'test-data.dss')
+retrieve = USGSDataRetrieve()
 retrieve.set_dssfilename(rts_dss)
 retrieve.set_begin_date(st)
 retrieve.set_end_date(et)
 retrieve.set_timezone('GMT')
 retrieve.set_tzdss('GMT')
-loc_file = os.path.join(cavistatus.get_database_directory(), 'locations.csv')
+loc_file = os.path.join(status.get_database_directory(), 'locations.csv')
 retrieve.set_locations_file(loc_file)
 retrieve.run()
 MessageBox.showInformation('Script Done!', 'Script Done')
