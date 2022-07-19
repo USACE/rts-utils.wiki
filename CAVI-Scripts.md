@@ -205,8 +205,8 @@ else:
     MessageBox.showError("No Forecast open or in 'Setup Tab'")
     raise Exception("No Forecast open or in 'Setup Tab'")
 
-rts_dss = os.path.join(cavistatus.get_database_directory(), 'test-data.dss')
-retrieve = usgs.USGSDataRetrieve()
+rts_dss = os.path.join(status.get_database_directory(), 'test-data.dss')
+retrieve = USGSDataRetrieve()
 retrieve.set_dssfilename(rts_dss)
 retrieve.set_begin_date(st)
 retrieve.set_end_date(et)
