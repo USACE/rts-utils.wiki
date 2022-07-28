@@ -3,7 +3,7 @@
 The initialization of the `rtsutils` package provides a *template* script (`cumulus.py`) that can be used as-is or copied.  Any local modifications to template scripts **will be overwritten** when `rtsutil_init.py` or `rtsutil_update.py` are executed; configurations for *template* scripts are also overwritten.  **It is recommended to rename a script to keep any local modifications**.  A *configuration* file for each script is created, read, and written by the executing script.  Script and config are linked by name and only managed by the executing script.
 
 ## Cumulus *Invoke* vs *Execute*
-Basic execution of the Cumulus script does not require any code modification.  The default behavior (*invoke*) is to present the user with a GUI to select a watershed, products, DSS file destination, save configurations, and execute the download request.  There is an option to *execute* the download request with pre-defined configutions without seeing the GUI, **HEADLESS** mode.  The **HEADLESS** option is controlled by one line in the code changing `HEADLESS = False` to `HEADLESS = True`.
+Basic execution of the Cumulus script does not require any code modification.  The default behavior (*invoke*) is to present the user with a GUI to select a watershed, products, DSS file destination, save configurations, and execute the download request.  There is an option to *execute* the download request with pre-defined configurations without seeing the GUI, **HEADLESS** mode.  The **HEADLESS** option is controlled by one line in the code changing `HEADLESS = False` to `HEADLESS = True`.
 
 **Note:** A configuration, using the GUI, must be created before running **HEADLESS**
 
@@ -37,7 +37,14 @@ The time window is determined by the CAVI's active tab.  If the active tab is `M
 
 # Watershed Extract
 
-The initialization of the `rtsutils` package provides a template script (`extract.py`) that can be used as-is or copied.  Any changes to the template script will be overwritten if the initialization script (`rtsutil_init.py`) is executed.  `rtsutil_update.py` only updates any changes to the [rts-utils](https://github.com/USACE/rts-utils) repository; modified scripts in the CAVI watershed are safe and not overwritten.  Configurations for the Extract script are also safe because each script, and copy of that script, creates its own configuration dependency.  A `HEADLESS` option is provided in the code allowing the user to create the configuration (HEADLESS = False) and then executing without the GUI (HEADLESS = True).  There are parameters that the user may need to change but in most cases these should be good.
+The initialization of the `rtsutils` package provides a *template* script (`extract.py`) that can be used as-is or copied.  Any local modifications to template scripts **will be overwritten** when `rtsutil_init.py` or `rtsutil_update.py` are executed; configurations for *template* scripts are also overwritten.  **It is recommended to rename a script to keep any local modifications**.  A *configuration* file for each script is created, read, and written by the executing script.  Script and config are linked by name and only managed by the executing script.
+
+This script is in development and only downloads specific USGS time series data.
+
+## Extract *Invoke* vs *Execute*
+Basic execution of the extract script does not require any code modification.  The default behavior (*invoke*) is to present the user with a GUI to select a watershed, DSS file destination, save configurations, and execute the download request.  There is an option to *execute* the download request with pre-defined configurations without seeing the GUI, **HEADLESS** mode.  The **HEADLESS** option is controlled by one line in the code changing `HEADLESS = False` to `HEADLESS = True`.
+
+**Note:** A configuration, using the GUI, must be created before running **HEADLESS**
 
 ```
 params_ = {
