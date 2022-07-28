@@ -48,6 +48,8 @@ Basic execution of the extract script does not require any code modification.  T
 
 **Note:** A configuration, using the GUI, must be created before running **HEADLESS**
 
+![extract](https://user-images.githubusercontent.com/37386268/181609327-d5278382-00cb-4042-a6ff-0a9e2edbc865.png)
+
 ```
 params_ = {
     "Host": "cumulus-api.corps.cloud",
