@@ -14,6 +14,8 @@ Invoke the GUI
 # False gives the user a UI to define the configurations
 HEADLESS = False
 ```
+![image](https://user-images.githubusercontent.com/46494851/181598830-4df77db9-71c6-406f-acde-6d6b75445155.png)
+
 
 Execute Headless
 ```python
