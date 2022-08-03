@@ -37,6 +37,8 @@ params_ = {
 ## Time Window
 The time window is determined by the CAVI's active tab.  If the active tab is `Modeling` and no forecast open, an exception is raised and the program stops.
 
+**Note:** If a time window is changed in any way, `Refresh` the time window before initiating scripts.  Also, the Cumulus download requests are limited to a **6 month** time window.
+
 # Watershed Extract
 
 The initialization of the `rtsutils` package provides a *template* script (`extract.py`) that can be used as-is or copied.  Any local modifications to template scripts **will be overwritten** when `rtsutil_init.py` or `rtsutil_update.py` are executed; configurations for *template* scripts are also overwritten.  **It is recommended to rename a script to keep any local modifications**.  A *configuration* file for each script is created, read, and written by the executing script.  Script and config are linked by name and only managed by the executing script.
