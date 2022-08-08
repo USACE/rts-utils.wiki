@@ -40,7 +40,9 @@ The time window is determined by the CAVI's active tab.  If the active tab is `M
 **Note:** If a time window is changed in any way, `Refresh` the time window before initiating scripts.  Also, the Cumulus download requests are limited to a **6 month** time window.
 
 ![image](https://user-images.githubusercontent.com/46494851/183461948-53e4644f-b320-4a61-82e0-e087edca6d3d.png) 
-![image](https://user-images.githubusercontent.com/46494851/183462096-edaef5c5-4230-4f0c-94f5-c030f35044f3.png)
+
+![image](https://user-images.githubusercontent.com/46494851/183462682-4c7662ea-8e9e-4ce2-aa18-a7fa1e4571ee.png)
+
 
 ***
 
