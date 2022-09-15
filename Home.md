@@ -5,7 +5,7 @@ _Please note, script_downloader has been replaced by the new process below._
 `rtsutils` has been refactored to act more like an installed Python package within the CAVI virtual environment.  Code that once added `rtsutils` to the `PYTHONPATH`, within each script, has been removed and CAVI configurations modified by the installer placing the package in the `PYTHONPATH`.  This allows for traditional `import` statements accessing `rtsutils` modules.  A single `include` statement will be added to the CWMS installation CAVI configuration file during the installation process.
 
 ### How to install:
-1. Copy the contents of [rtsutils_init.py](https://raw.githubusercontent.com/USACE/rts-utils/stable/dist/rtsutils_init.py)
+1. Copy the contents of [rtsutils_init.py](https://github.com/USACE/rts-utils/wiki/Initialization-Script#rtsutils_initpy)
 1. Create a new script in the CWMS CAVI/HEC-RTS called **rtsutils_init**
 1. Paste the contents of Step 1 into the new script, saving the script.
 1. Run **rtsutils_init** (recommend running with the CAVI's `Tools | Console Output...` in case of errors)
