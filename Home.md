@@ -20,6 +20,7 @@ After restarting the CAVI, you should now have the following scripts available:
 ![Screen Shot 2022-03-16 at 11 07 41 AM](https://user-images.githubusercontent.com/46494851/158622288-47de3a62-b11c-4920-bfbb-878f3c0092d1.png)
 
 
+After successful installation and setup, you do **not** need to run the **rtsutils_init** again.
 
 
 ### How to update:
